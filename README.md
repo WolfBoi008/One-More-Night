@@ -27,6 +27,8 @@
 - Gasoline and Lighter (for BiD Ending)
 - Note Pieces (for PtWP Ending)
 - Mask Fragments (for FS Ending)
+- Crowbar (for EtN Ending)
+- Fran's Energy (for FFA Ending)
 - Progressive Nights
 - Pre-Run Shop Items
 - Main Items
@@ -50,9 +52,12 @@
 - Solo Mode
 - Hard Achievements
 - Achievement Challenges
-- Deathsanity
 - Fishsanity
+- Endless Nights (aka Nights past 21)
+- One Nighter
+- Deathsanity
 - Buttonsanity
-- Flashlight Skins
+- OSTsanity
 - Bell Logic
+- Flashlight Skins
 - Connection
