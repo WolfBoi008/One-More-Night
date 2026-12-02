@@ -1,6 +1,510 @@
 {
-	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
+	"$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.events.schema.json",
     "data": [
+        {
+            "name": "Heat Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Scorched| OR |Heat|"
+        },
+        {
+            "name": "Music Tape Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Puppeteered| OR |Music Tape|"
+        },
+        {
+            "name": "Balloon Boy Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Balloon Boy|"
+        },
+        {
+            "name": "Balloon Girl Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Balloon Girl|"
+        },
+        {
+            "name": "Baby Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Baby|"
+        },
+        {
+            "name": "Bad Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Bad|"
+        },
+        {
+            "name": "Ball Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Ball|"
+        },
+        {
+            "name": "Barry Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Barry| OR |Barry's Top Hat|"
+        },
+        {
+            "name": "Funsy Barry Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Funsy Barry|"
+        },
+        {
+            "name": "New Barry Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|New Barry|"
+        },
+        {
+            "name": "Old Barry Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Old Barry|"
+        },
+        {
+            "name": "Yellow Barry Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Yellow Barry|"
+        },
+        {
+            "name": "Bomb Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Bomb| OR |Red Flag|"
+        },
+        {
+            "name": "Broken Cat Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Broken Cat|"
+        },
+        {
+            "name": "Broken Chimp Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Broken Chimp|"
+        },
+        {
+            "name": "Bunny Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Bunny|"
+        },
+        {
+            "name": "New Bunny Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|New Bunny|"
+        },
+        {
+            "name": "Old Bunny Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Old Bunny|"
+        },
+        {
+            "name": "Burnt Trap Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Burnt Trap|"
+        },
+        {
+            "name": "Cadence Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Cadence|"
+        },
+        {
+            "name": "Chains Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Chains|"
+        },
+        {
+            "name": "Chicken Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Chicken|"
+        },
+        {
+            "name": "Funsy Chicken Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Funsy Chicken|"
+        },
+        {
+            "name": "New Chicken Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|New Chicken|"
+        },
+        {
+            "name": "Old Chicken Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Old Chicken|"
+        },
+        {
+            "name": "Customer Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Customer|"
+        },
+        {
+            "name": "Destroyman III Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Destroyman III|"
+        },
+        {
+            "name": "Dry Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Dry| OR |Dry's Calculator|"
+        },
+        {
+            "name": "Exhaustion Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Exhaustion|"
+        },
+        {
+            "name": "Empty Suit Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Empty Suit|"
+        },
+        {
+            "name": "Figure Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Figure| OR |Figure's Glowstick|"
+        },
+        {
+            "name": "Fox Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Fox|"
+        },
+        {
+            "name": "Funsy Fox Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Funsy Fox|"
+        },
+        {
+            "name": "Old Fox Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Old Fox|"
+        },
+        {
+            "name": "Fran Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Fran|"
+        },
+        {
+            "name": "Gisela Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Gisela|"
+        },
+        {
+            "name": "Glitch Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Glitch|"
+        },
+        {
+            "name": "Hand Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Hand|"
+        },
+        {
+            "name": "Hesitation Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Hesitation|"
+        },
+        {
+            "name": "Isra Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Isra| OR |Isra's Chicken|"
+        },
+        {
+            "name": "Jan Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Jan|"
+        },
+        {
+            "name": "Jaws Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Jaws|"
+        },
+        {
+            "name": "Jordi 'Jumpscare' Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Jordi 'Jumpscare'| OR |Jordi's Paint Brush|"
+        },
+        {
+            "name": "Kono Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Kono|"
+        },
+        {
+            "name": "Mango Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Mango|"
+        },
+        {
+            "name": "Mart Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Mart|"
+        },
+        {
+            "name": "MikePike Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|MikePike|"
+        },
+        {
+            "name": "My Shadow Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|My Shadow| OR |My own Shadow|"
+        },
+        {
+            "name": "Noob Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Noob|"
+        },
+        {
+            "name": "Pillar Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Pillar|"
+        },
+        {
+            "name": "Pot0s Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Pot0s|"
+        },
+        {
+            "name": "Puppet Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Puppet| OR |Handheld Music Box|"
+        },
+        {
+            "name": "Raptor Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Raptor|"
+        },
+        {
+            "name": "Roxie Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Roxie|"
+        },
+        {
+            "name": "Rush Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Rush|"
+        },
+        {
+            "name": "Screech Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Screech|"
+        },
+        {
+            "name": "Sprayed Arrows Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Sprayed Arrows|"
+        },
+        {
+            "name": "Strings Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Strings|"
+        },
+        {
+            "name": "Toxicity Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Toxicity|"
+        },
+        {
+            "name": "Ventilation Errors Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Ventilation Errors|"
+        },
+        {
+            "name": "Void Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Void|"
+        },
+        {
+            "name": "Wormcave Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Wormcave|"
+        },
+        {
+            "name": "ZGuesto Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|ZGuesto|"
+        }
     ]
 }
 

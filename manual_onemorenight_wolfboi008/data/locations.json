@@ -509,7 +509,7 @@
     "category": [
       "Enemy-Specific"
     ],
-    "requires": "|Golden Gun| OR (|Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
+    "requires": "|Golden Gun| OR (|Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
   },
   {
     "name": "Beat a Night with Stratosfear Active",
@@ -517,7 +517,7 @@
     "category": [
       "Enemy-Specific"
     ],
-    "requires": "|Stratosfear| OR (|Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
+    "requires": "|Stratosfear| OR (|Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
   },
   {
     "name": "Beat a Night with White Active",
@@ -525,7 +525,7 @@
     "category": [
       "Enemy-Specific"
     ],
-    "requires": "|White| OR (|Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
+    "requires": "|White| OR (|Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
   },
   {
     "name": "Beat a Night with Music Tape Active",
@@ -1221,7 +1221,7 @@
     "category": [
       "Nights"
     ],
-    "requires": "|Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|"
+    "requires": "|Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|"
   },
   {
     "name": "FS Ending",
@@ -1229,7 +1229,7 @@
     "category": [
       "Nights"
     ],
-    "requires": "|Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|"
+    "requires": "|Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|"
   },
   {
     "name": "FFA Ending",
@@ -1277,7 +1277,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|",
+    "requires": "|Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|",
     "victory": true
   },
   {
@@ -1286,7 +1286,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Soaked| AND |Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|",
+    "requires": "|Soaked| AND |Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|",
     "victory": true
   },
   {
@@ -1294,7 +1294,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|",
+    "requires": "|Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|",
     "victory": true
   },
   {
@@ -1303,7 +1303,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Puppeteered| AND |Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|",
+    "requires": "|Puppeteered| AND |Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|",
     "victory": true
   },
   {
@@ -1348,7 +1348,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Progressive Night:20| AND |Gasoline| AND |Lighter| AND |Jordi's Paint Brush| AND |Note Piece:4| AND |Handheld Music Box| AND |Mask Fragment:3| AND |Fran| AND |Fran's Energy| AND |Crowbar|",
+    "requires": "|Progressive Night:20| AND |Gasoline| AND |Lighter| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3| AND |Fran| AND |Fran's Energy| AND |Crowbar|",
     "victory": true
   },
   {
@@ -1357,7 +1357,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Progressive Night:20| AND |Scorched| AND |Gasoline| AND |Lighter| AND |Soaked| AND |Jordi's Paint Brush| AND |Note Piece:4| AND |Puppeteered| AND |Handheld Music Box| AND |Mask Fragment:3| AND |Fast| AND |Fran| AND |Fran's Energy| AND |Resourceful| AND |Crowbar|",
+    "requires": "|Progressive Night:20| AND |Scorched| AND |Gasoline| AND |Lighter| AND |Soaked| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4| AND |Puppeteered| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3| AND |Fast| AND |Fran| AND |Fran's Energy| AND |Resourceful| AND |Crowbar|",
     "victory": true
   },
   {
@@ -1581,7 +1581,7 @@
       "Achievements",
       "Hard Achievements"
     ],
-    "requires": "|Soaked| AND |Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|"
+    "requires": "|Soaked| AND |Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|"
   },
   {
     "name": "Pulled by Strings",
@@ -1590,7 +1590,7 @@
       "Achievements",
       "Hard Achievements"
     ],
-    "requires": "|Puppeteered| AND |Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|"
+    "requires": "|Puppeteered| AND |Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|"
   },
   {
     "name": "Faster than light",
@@ -1765,7 +1765,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Threats:1|"
+    "requires": "|@Accessible Memories:1|"
   },
   {
     "name": "Urban Myth",
@@ -1774,7 +1774,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Threats:5|"
+    "requires": "|@Accessible Memories:5|"
   },
   {
     "name": "Urban Legend",
@@ -1783,7 +1783,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Threats:15|"
+    "requires": "|@Accessible Memories:15|"
   },
   {
     "name": "Urban Plague",
@@ -1792,7 +1792,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Threats:30|"
+    "requires": "|@Accessible Memories:30|"
   },
   {
     "name": "Urban Nightmare",
@@ -1801,7 +1801,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Threats:45|"
+    "requires": "|@Accessible Memories:45|"
   },
   {
     "name": "Star of the Endless Void",
@@ -1810,7 +1810,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Threats:ALL| AND |Heat| AND |Music Tape|"
+    "requires": "|@Accessible Memories:ALL|"
   },
   {
     "name": "The Nightmare Begins",
@@ -1992,7 +1992,7 @@
       "Achievements",
       "Hard Achievements"
     ],
-    "requires": "({YamlCompare(goal = 0)} AND |Progressive Night:19|) OR (|Progressive Night:20| AND |Gasoline| AND |Lighter|) OR (|Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|) OR (|Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|)"
+    "requires": "({YamlCompare(goal = 0)} AND |Progressive Night:19|) OR (|Progressive Night:20| AND |Gasoline| AND |Lighter|) OR (|Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|) OR (|Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|)"
   },
   {
     "name": "Shiny Things make me Happy",
@@ -2939,7 +2939,7 @@
     "category": [
       "Deathsanity"
     ],
-    "requires": "|Puppet| OR |Handheld Music Box|"
+    "requires": "|Puppet| OR |Puppet| AND |Handheld Music Box|"
   },
   {
     "name": "Raptor Death",
@@ -3035,7 +3035,7 @@
     "category": [
       "Deathsanity"
     ],
-    "requires": "|Golden Gun| OR (|Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
+    "requires": "|Golden Gun| OR (|Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
   },
   {
     "name": "Stratosfear Death",
@@ -3043,7 +3043,7 @@
     "category": [
       "Deathsanity"
     ],
-    "requires": "|Stratosfear| OR (|Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
+    "requires": "|Stratosfear| OR (|Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
   },
   {
     "name": "White Jumpscare",
@@ -3052,7 +3052,7 @@
     "category": [
       "Deathsanity"
     ],
-    "requires": "|White| OR (|Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
+    "requires": "|White| OR (|Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Progressive Night:17| AND |Note Piece:4|)"
   },
   {
     "name": "Myself Death",
@@ -3076,7 +3076,7 @@
     "category": [
       "Deathsanity"
     ],
-    "requires": "|Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|"
+    "requires": "|Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|"
   },
   {
     "name": "Observer Myself Death",
@@ -3792,7 +3792,7 @@
     "category": [
       "OSTsanity"
     ],
-    "requires": "|Progressive Night:19| AND |Jordi's Paint Brush| AND |Note Piece:4|"
+    "requires": "|Progressive Night:19| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|"
   },
   {
     "name": "Paint The World Purple",
@@ -3800,7 +3800,7 @@
     "category": [
       "OSTsanity"
     ],
-    "requires": "|Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|"
+    "requires": "|Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|"
   },
   {
     "name": "Respect",
@@ -3808,7 +3808,7 @@
     "category": [
       "OSTsanity"
     ],
-    "requires": "|Progressive Night:20| AND |Jordi's Paint Brush| AND |Note Piece:4|"
+    "requires": "|Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4|"
   },
   {
     "name": "Struggling Strings",
@@ -3816,7 +3816,7 @@
     "category": [
       "OSTsanity"
     ],
-    "requires": "|Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|"
+    "requires": "|Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|"
   },
   {
     "name": "Resilience",
@@ -3824,7 +3824,7 @@
     "category": [
       "OSTsanity"
     ],
-    "requires": "|Progressive Night:20| AND |Handheld Music Box| AND |Mask Fragment:3|"
+    "requires": "|Progressive Night:20| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3|"
   },
   {
     "name": "Eager to die",
