@@ -1810,7 +1810,7 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Accessible Memories:ALL|"
+    "requires": "|@Accessible Memories:63|"
   },
   {
     "name": "The Nightmare Begins",
