@@ -1,5 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionSet
+from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionSet, OptionList
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -32,7 +32,7 @@ class TotalCharactersToWinWith(Range):
     range_end = 50
     default = 50
 
-class CustomPresets(OptionSet):
+class CustomPresets(OptionList):
     """
     If you'd like to have Custom Presets enabled, choose the difficulties of Custom Presets that you'd like to do. The strings to copy paste all of the Custom Presets can be found in the zipped folder where you downloaded the apworld. Some Custom Presets have additional notes/requirements, so keep them in mind before choosing which ones you do/don't want to do!
     Valid difficulties are Easy, Intermediate, Hard, and Lunatic. Be careful since these are case sensitive!

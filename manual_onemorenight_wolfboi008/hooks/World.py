@@ -121,6 +121,8 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
         starting_items.append("Fast")
     elif world.options.starting_state_of_mind.value == 7:
         starting_items.append("Resourceful")
+    elif world.options.starting_state_of_mind.value == 8:
+        starting_items.append("Jolly")
     
     if world.options.starting_difficulty.value == 0:
         starting_items.append("Casual")

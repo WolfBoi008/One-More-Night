@@ -536,6 +536,22 @@
     "requires": "|Puppeteered| OR |Music Tape|"
   },
   {
+    "name": "Beat a Night with Gift Quota Active",
+    "region": "Sandbox Mode",
+    "category": [
+      "Enemy-Specific"
+    ],
+    "requires": "|Jolly| OR |Gift Quota|"
+  },
+  {
+    "name": "View Gift Quota Memory",
+    "region": "Lobby",
+    "category": [
+      "Memories"
+    ],
+    "requires": "|Jolly| OR |Gift Quota|"
+  },
+  {
     "name": "View Heat Memory",
     "region": "Lobby",
     "category": [
@@ -1343,6 +1359,15 @@
     "victory": true
   },
   {
+    "name": "Spreading Holiday Cheer",
+    "region": "Roguelike Mode",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Jolly| AND |Progressive Night:20| AND |Jordi 'Jumpscare'| AND |Jordi's Paint Brush| AND |Note Piece:4| AND |Puppet| AND |Handheld Music Box| AND |Mask Fragment:3| AND |Fran| AND |Fran's Energy|",
+    "victory": true
+  },
+  {
     "name": "All Endings",
     "region": "Roguelike Mode",
     "category": [
@@ -1505,7 +1530,7 @@
     "category": [
       "Achievements"
     ],
-    "requires": "(|Calm| AND ((|Four-Leaf Clover| AND |Progressive Night:12|) OR |My Heart Locket|)) OR ((|Guilty| OR |Devastated| OR |Scorched|) AND (|Four-Leaf Clover| OR |My Heart Locket|) AND |Progressive Night:9|)"
+    "requires": "((|Calm| OR |Scorched| OR |Jolly|) AND ((|Four-Leaf Clover| AND |Progressive Night:12|) OR |My Heart Locket|)) OR ((|Guilty| OR |Devastated| OR |Soaked| OR |Puppeteered| OR |Fast| OR |Resourceful|) AND (|Four-Leaf Clover| OR |My Heart Locket|) AND |Progressive Night:9|)"
   },
   {
     "name": "Broken Soul",
@@ -1514,7 +1539,7 @@
       "Achievements",
       "Hard Achievements"
     ],
-    "requires": "|Calm| AND |Four-Leaf Clover| AND |Progressive Night:9|"
+    "requires": "(|Calm| OR |Scorched| OR |Jolly|) AND |Four-Leaf Clover| AND |Progressive Night:9|"
   },
   {
     "name": "Let there be light!",
@@ -1611,26 +1636,6 @@
     "requires": "|Resourceful| AND |Progressive Night:20| AND |Crowbar|"
   },
   {
-    "name": "Placeholder Ending + State of Mind Achievement 1",
-    "region": "Roguelike Mode",
-    "category": [
-      "Achievements",
-      "Hard Achievements",
-      "Placeholder"
-    ],
-    "requires": "|Placeholder State of Mind 1| AND |Progressive Night:20| AND |Fran's Energy|"
-  },
-  {
-    "name": "Placeholder Ending + State of Mind Achievement 2",
-    "region": "Roguelike Mode",
-    "category": [
-      "Achievements",
-      "Hard Achievements",
-      "Placeholder"
-    ],
-    "requires": "|Placeholder State of Mind 2| AND |Progressive Night:20| AND |Crowbar|"
-  },
-  {
     "name": "I called for help.",
     "region": "Roguelike Mode",
     "category": [
@@ -1652,7 +1657,7 @@
     "category": [
       "Achievements"
     ],
-    "requires": "(|Calm| AND |Four-Leaf Clover| AND |Progressive Night:12|) OR (|Four-Leaf Clover| AND |Progressive Night:7|) OR ({YamlEnabled(hardachievements)} AND |Progressive Night:12|)"
+    "requires": "(|Four-Leaf Clover| AND |Progressive Night:7|) OR ({YamlEnabled(hardachievements)} AND |Progressive Night:12|)"
   },
   {
     "name": "Egg",
@@ -1810,7 +1815,8 @@
       "Achievements",
       "Memories"
     ],
-    "requires": "|@Accessible Memories:63|"
+    "requires": "|@Accessible Memories:64|",
+    "comment": "The fuck do you mean, '|Item Name:ALL| has some problems on stable'? How do you let this slip under the radar? Now I have to keep a tally of how many Memory Entry Threats there are and update it EVERY TIME the game updates. Damn you, Manual Maintainers, for making my job harder than it needs to be..."
   },
   {
     "name": "The Nightmare Begins",
@@ -1983,7 +1989,7 @@
     "category": [
       "Achievements"
     ],
-    "requires": "(|My own Shadow| AND |Progressive Night:7|) OR (|Calm| AND |Progressive Night:15|) OR ((|Guilty| OR |Devastated| OR |Scorched| OR |Soaked| OR |Puppeteered| OR |Fast| OR |Resourceful|) AND |Progressive Night:11|)"
+    "requires": "(|My own Shadow| AND |Progressive Night:7|) OR ((|Calm| OR |Scorched| OR |Jolly|) AND |Progressive Night:15|) OR ((|Guilty| OR |Devastated| OR |Soaked| OR |Puppeteered| OR |Fast| OR |Resourceful|) AND |Progressive Night:11|)"
   },
   {
     "name": "Empty Victory",

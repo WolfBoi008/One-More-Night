@@ -65,19 +65,9 @@
   },
   {
     "count": 1,
-    "name": "Placeholder State of Mind 1",
+    "name": "Jolly",
     "category": [
-      "States of Mind",
-      "Placeholder"
-    ],
-    "progression": true
-  },
-  {
-    "count": 1,
-    "name": "Placeholder State of Mind 2",
-    "category": [
-      "States of Mind",
-      "Placeholder"
+      "States of Mind"
     ],
     "progression": true
   },
@@ -104,6 +94,15 @@
       "Difficulties"
     ],
     "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Broken",
+    "category": [
+      "Difficulties",
+      "Placeholder"
+    ],
+    "useful": true
   },
   {
     "count": 1,
@@ -638,6 +637,14 @@
   {
     "count": 1,
     "name": "Music Tape",
+    "category": [
+      "Route-Specific Threats"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gift Quota",
     "category": [
       "Route-Specific Threats"
     ],
@@ -1762,7 +1769,7 @@
   },
   {
     "count": 1,
-    "name": "Christmas Colors (Green and Red)",
+    "name": "Christmas Colors (Green and Red 2025)",
     "category": [
       "Flashlight Skins"
     ],
@@ -1778,7 +1785,7 @@
   },
   {
     "count": 1,
-    "name": "Christmas Gift (Blue and Yellow)",
+    "name": "Christmas Gift (Cyan and Yellow)",
     "category": [
       "Flashlight Skins"
     ],
@@ -1835,6 +1842,54 @@
   {
     "count": 1,
     "name": "Christmas Spirit",
+    "category": [
+      "Flashlight Skins"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Christmas Colors (Blue and Yellow)",
+    "category": [
+      "Flashlight Skins"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Christmas Colors (Green and Red 2026)",
+    "category": [
+      "Flashlight Skins"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Christmas Gift (Blue and Yellow)",
+    "category": [
+      "Flashlight Skins"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Christmas Candle",
+    "category": [
+      "Flashlight Skins"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Snow Coil",
+    "category": [
+      "Flashlight Skins"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Christmas Hat",
     "category": [
       "Flashlight Skins"
     ],

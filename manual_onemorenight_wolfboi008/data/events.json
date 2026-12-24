@@ -2,6 +2,14 @@
 	"$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.events.schema.json",
     "data": [
         {
+            "name": "Gift Quota Memory",
+            "region": "Sandbox Mode",
+            "category": [
+                "Accessible Memories"
+            ],
+            "requires": "|Jolly| OR |Gift Quota|"
+        },
+        {
             "name": "Heat Memory",
             "region": "Sandbox Mode",
             "category": [
